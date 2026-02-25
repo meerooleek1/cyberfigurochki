@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>CYBER_CORE</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <header class="interface">
+        <div class="logo">NEURAL_NET</div>
+        <nav class="modes">
+            <button class="btn active" data-index="0">НЕЙРО_ОБЛАКО</button>
+            <button class="btn" data-index="1">СИНГУЛЯРНОСТЬ</button>
+            <button class="btn" data-index="2">КРИСТАЛЛ</button>
+        </nav>
+    </header>
+
+    <div class="info-panel">
+        <h1 id="title">НЕЙРО_ОБЛАКО</h1>
+        <p id="desc">Динамическая система из 5000 точек, реагирующая на вектор смещения курсора.</p>
+    </div>
+
+    <canvas id="scene"></canvas>
+    <script src="script.js"></script>
+</body>
+</html>

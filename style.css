@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+body, html {
+    margin: 0; padding: 0;
+    background: #000;
+    color: #00f2ff;
+    font-family: 'Orbitron', sans-serif;
+    overflow: hidden;
+}
+
+#scene {
+    position: fixed;
+    top: 0; left: 0;
+    z-index: 1;
+}
+
+.interface {
+    position: fixed;
+    top: 0; width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    z-index: 10;
+    box-sizing: border-box;
+}
+
+.modes {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    background: none;
+    border: 1px solid #00f2ff;
+    color: #00f2ff;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: 'Orbitron', sans-serif;
+    transition: all 0.3s;
+}
+
+.btn.active, .btn:hover {
+    background: #00f2ff;
+    color: #000;
+    box-shadow: 0 0 20px #00f2ff;
+}
+
+.info-panel {
+    position: fixed;
+    bottom: 50px;
+    left: 50px;
+    z-index: 10;
+    max-width: 400px;
+    pointer-events: none;
+}
+
+h1 { font-size: 2em; margin: 0; text-shadow: 0 0 10px #00f2ff; }
+p { font-size: 0.8em; opacity: 0.7; margin-top: 10px; }
